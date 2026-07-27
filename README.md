@@ -1,73 +1,71 @@
-## Hi, I’m Jesús García! Welcome to my profile.
-
-**Full Stack Developer**
-
-[LinkedIn](https://www.linkedin.com/in/jesuscnnbs) | [GitHub](https://github.com/jesuscnnbs)  
-
-📍 Almería, Spain
+# Jesús García
+**Full Stack Developer**  
+📍 Almería, Spain | 📞 +34 648 60 58 14 | ✉️ jesuscnnbs@gmail.com  
+🌐 [Portfolio](https://nextjs-portfolio-six-green.vercel.app) | 🔗 [LinkedIn](https://www.linkedin.com/in/jesuscnnbs) | 🐙 [GitHub](https://github.com/jesuscnnbs)
 
 ---
 
 ## Profile
-Full Stack Developer with 5+ years’ experience in scalable web and mobile solutions (React, Next.js, Vue.js, Java Spring Boot). Proven track record in fintech, healthtech, and energy. Skilled in Agile, TDD, and AI-driven tools. Passionate about delivering clean, performant code and mentoring teams. Seeking mid-senior roles to contribute across the stack.
+Full Stack Developer with 5+ years of experience in building scalable web and mobile solutions across fintech, healthtech, energy, and AI domains. Expert in **React, Next.js, Vue.js, and Java Spring Boot 3**. Proven track record in Agile environments, TDD, CI/CD, and AI-driven automation. Passionate about delivering clean code, performance optimization, and team mentoring.
 
 ---
 
 ## Skills
 
-- **Frontend:** React.js, Next.js, Vue.js, React Native, Typescript, Javascript
-- **Backend:** Java (Spring Boot 3), Python, PHP (Laravel), Node.js, NestJS, SQL, MongoDB
-- **Testing:** Cypress, Jest, TDD, E2E
-- **DevOps:** Git, CI/CD (Github Actions)
-- **AI/ML:** OpenAI, Claude, Midjourney, Stable Diffusion
-- **Languages:** Spanish (Native), English (B2), French (Basic)
+- **Frontend:** React.js, Next.js, Vue.js, React Native, TypeScript, JavaScript
+- **Backend:** Java (Spring Boot 3), Node.js, NestJS, Python, PHP (Laravel), Express, REST & SOAP APIs
+- **Databases & DevOps:** SQL, MongoDB, Git, GitHub Actions, Jenkins, Terraform, Docker
+- **Testing:** Jest, Cypress, Percy, TDD, E2E Testing
+- **AI / ML & Automation:** OpenAI API, Claude, Midjourney, Stable Diffusion, Vertex AI, Google Cloud Vision API
+- **Languages:** Spanish (Native), English (B2 - Professional), French (Basic)
+
+---
+
+## Logros Destacados (Key Highlights)
+- **AI Agent Implementation:** Enhanced team productivity by 25% and reduced content creation time by 50% through AI automation.
+- **App Migration Success:** Migrated legacy mobile app from Angular to React Native, boosting performance by 30%.
+- **Dashboard Optimization:** Developed high-performance energy dashboards, increasing data processing speed by 20%.
 
 ---
 
 ## Work Experience
 
-**Artificial Intelligence Talentum**  
-_Full Stack Developer_ | May 2025 – Jul 2025
+### **Artificial Intelligence Talentum**
+**Full Stack Developer** | *May 2025 – Jul 2025*
+- Built high-performance REST APIs in Java (Spring Boot 3) focused on modern Java features, security, and integration with SOAP services.
+- Developed dynamic front-end web applications with React.js.
 
-**Snorkel Spain SL**  
-_Frontend Developer_ | Jul 2024 – Nov 2024
+### **Snorkel Spain SL**
+**Frontend Developer** | *Jun 2024 – Nov 2024*
+- Developed an AI agent using React.js, Laravel, OpenAI, Claude, Midjourney, Stable Diffusion, and Vertex AI, improving content creation efficiency by 100%.
 
-**Alten Spain**  
-_Software Developer Consultant_ | Feb 2022 – Jun 2023  
-- Developed scalable REST APIs with Spring Boot 3, focused on performance and security.
-- Led React.js front-end for responsive dashboards.
-- Integrated and consumed SOAP services.
-- Delivered an AI agent improving content creation efficiency by 100%.
-- Migrated banking app from Angular to React Native.
-- Implemented dashboards for energy sector (Java, Python, Vue.js, Cypress, Percy).
+### **Alten Spain**
+**Software Developer Consultant** | *Feb 2022 – Jun 2023*
+- Executed banking app migration from Angular to React Native, increasing performance by 30%.
+- Developed energy management dashboards with Java Spring Boot, Python, Vue.js, Cypress, and Percy.
+- Built CI/CD automated pipelines with Jenkins, Terraform, Docker, and GitHub.
 
-**Rithmi**  
-_Software Engineer_ | May 2020 – Jan 2022  
-- Built mobile health monitoring app (React Native, Typescript, Node.js, NestJS).
-- Developed and maintained automated tests (Jest).
-- Participated in Agile teams.
+### **Rithmi**
+**Software Engineer** | *May 2020 – Jan 2022*
+- Developed a cross-platform mobile health monitoring app (React Native, TypeScript, iOS, Android, Node.js, NestJS).
+- Maintained automated testing suites (Jest) in Agile teams.
 
-**Ascendio Systems**  
-_Co-Founder & Front-end Developer_ | 2018 – 2019  
-- Developed SPA solutions in Vue.js.
-- Built CMS for e-commerce.
-- Integrated Hubspot for mid-sized companies.
+### **Ascendio Systems**
+**Co-Founder & Front-end Developer** | *Jun 2018 – Feb 2020*
+- Developed Single Page Applications (SPAs) in Vue.js and custom e-commerce CMS solutions.
+- Integrated HubSpot CRM and Google Cloud Vision API for enterprise clients.
 
 ---
 
-## Education
+## Education & Training
 
-**Universitat Politècnica de València**  
-Bachelor’s in Telecommunication Technologies Engineering (2012 – 2017)
-
-### Relevant Courses
-- React.gg (ui.dev)
-- Vue – The Complete Guide (Udemy)
+- **AI Engineering (LLMs, AI Agents, Automation)** – 4Geeks Academy *(2026 – Present)*
+- **Bachelor’s Degree in Telecommunication Technologies Engineering** – Universitat Politècnica de València *(2012 – 2017)*
+- **Relevant Courses:** React.gg (ui.dev), Vue – The Complete Guide (Udemy)
 
 ---
 
 ## Conferences
 
-- Laracon EU 2019 - Madrid
-- Awwwards Conference Leaders - Valencia 2024
-- Awwwards Conference Developers - Valencia 2024
+- **Awwwards Conference Leaders & Developers** – Valencia (2024)
+- **Laracon EU** – Madrid (2019)
